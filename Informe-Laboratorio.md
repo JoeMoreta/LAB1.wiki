@@ -46,3 +46,8 @@ En este punto se contestará todo lo planteado en las guías. </p>
 5. VIDEO <p>
 Aqui den estar el link de youtube de los videos en los que se explique el funcionamiento y la implementación del proyecto. En el video se debe explicar 4 ejercicios o problemas. </p>
 
+6. CONCLUSIONES <p>
+Se estable las conclusiones de cada asunto investigado, implicaciones para la teoría y resultados de las experiencias. Estos siempre estarán en relaciona los objetivos generales y específicos. </p>
+
+7. BIBLIOGRAFÍA <p>
+Emplear normas APA para el informe e IEEE para el artículo </p>
