@@ -20,6 +20,9 @@ Al finalizar la investigación, los objetivos han de ser identificables con los 
 Considerar la Taxonomía de Bloom </p>
 
 ## 2. MARCO TEÓRICO 
+
+![image](https://user-images.githubusercontent.com/105681693/169441767-df272810-69c4-4343-be7b-aed5f69c7e60.png)
+
 <p>Este punto requiere que el estudiante realice una amplia consulta bibliográfica sobre el tema de su trabajo.
 Se describe la teoría o conjunto teórico apropiado con la cual el investigador enfrenta su proyecto y la realidad dentro del cual se ubica el problema de investigación, incluye:
 
