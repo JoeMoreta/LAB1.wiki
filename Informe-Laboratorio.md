@@ -2,6 +2,8 @@
 ## 1. OBJETIVOS 
 ### 1.1 Objetivo General:
 * Investigar sobre el uso de las leyes del Kirchhoff para voltajes y corrientes fundamentales a lo largo de la materia de fundamentos eléctricos, mediante aplicaciones en línea, cálculos con fórmula y el uso de aparatos electrónicos. 
+* Calcular los valores de voltajes, corrientes y resistencias, enfocándose en lo aprendido en el estudio dela materia con la ayuda de los distitos objetos de medición.
+ 
 ### 1.2 Objetivos Específicos:
 * Analizar a profundidad las leyes de ohm, los circuitos en serie y paralelo para poder realizar el respectivo laboratorio.
 * Dar uso a páginas o programas prácticos, para así comprender los conceptos de una manera más intuitiva y sencilla.
@@ -77,6 +79,11 @@ Es un circuito que contiene tanto resistores en serie como en paralelo, tal como
 
 ![image](https://user-images.githubusercontent.com/105671364/169489471-da3377ba-629c-4e77-ab9c-0e282b856f82.png)
 
+* Tabla 1.2
+
+![image](https://user-images.githubusercontent.com/105671364/169569285-13308778-3bce-455f-acc9-fe1fbd833ca7.png)
+
+
 * TABLA 1.3
 
 ![image](https://user-images.githubusercontent.com/105671364/169488472-444a4461-669f-444c-a92c-1ca84a0f4e60.png)
@@ -88,6 +95,7 @@ Es un circuito que contiene tanto resistores en serie como en paralelo, tal como
 <p>Se estable las conclusiones de cada asunto investigado, implicaciones para la teoría y resultados de las experiencias. Estos siempre estarán en relaciona los objetivos generales y específicos. </p>
 
 ## 7. BIBLIOGRAFÍA https
+- Electrónica, M. [MundoElectrónica]. (2020, May 21). Cómo Solucionar Circuitos Mixtos | Teoría básica. Youtube. https://www.youtube.com/watch?v=245-usgm-pk
 -  Canva.Com. Retrieved May 20, 2022, from https://www.canva.com/design/DAFBMpvx6yM/ix4fSmBbzL8C5GLhK5h14g/edit?layoutQuery=mapa+menatal#
 - Anonimo. (2020, Diciembre 2). Ley de voltajes de Kirchhoff - electrónica unicrom. Electrónica Unicrom. https://unicrom.com/ley-de-voltajes-de-kirchhoff/
 - Rescatado. Mayo 20, 2022, por http://-https://www.mecatronicalatam.com/es/tutoriales/teoria/leyes-de-kirchhoff/
