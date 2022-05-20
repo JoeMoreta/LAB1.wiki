@@ -5,7 +5,6 @@
 ### 1.2 Objetivos Específicos:
 * Analizar a profundidad las leyes de ohm, los circuitos en serie y paralelo para poder realizar el respectivo laboratorio.
 * Dar uso a páginas o programas prácticos, para así comprender los conceptos de una manera más intuitiva y sencilla.
-* Tener las distintas fórmulas para calcular a la mano, junto con el circuito del simulador y las distintas tablas a completar.
 * Analizar las distintas fórmulas para poder realizar cálculos precisos junto a los circuitos desarrollados en los programas prácticos.
 
 ## 2. MARCO TEÓRICO 
