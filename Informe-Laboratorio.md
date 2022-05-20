@@ -37,31 +37,33 @@ Es un circuito que contiene tanto resistores en serie como en paralelo, tal como
 ![image](https://user-images.githubusercontent.com/105681693/169446321-653cd2c5-2409-4721-a572-2c25d2024a5b.png)
 
 ### <p>3.2.Tabla trayectorias:
+![image](https://user-images.githubusercontent.com/105696051/169567010-cea8959d-ce5a-4b58-b930-5b3ec2e54a3f.png)
+
 ### <p>3.3.Verifique si se cumple la Ley de Kirchhoff de Corrientes en cada nodo, tomando con signo positivo las corrientes que entran al nodo y con signo negativo las que salen del nodo. Anote los resultados en la tabla 1.3.
 
 ![image](https://user-images.githubusercontent.com/105671364/169481814-23fc900c-e17a-4b03-9a2b-07f9d2baf7c7.png)
 
-3.3.1.-Corriente Total
+#### 3.3.1 Corriente Total
 
 ![image](https://user-images.githubusercontent.com/105671364/169482361-0146c925-f71c-4679-a3bb-ecff2b242f02.png)
 
-3.3.2.- Corriente en el nodo 1
+#### 3.3.2 Corriente en el nodo 1
 
 ![image](https://user-images.githubusercontent.com/105671364/169482489-26d4bcd5-ae33-4c13-b26e-3b879eed3c81.png)
 
-3.3.3.- Corriente en el nodo 2
+#### 3.3.3 Corriente en el nodo 2
 
 ![image](https://user-images.githubusercontent.com/105671364/169482661-1b74b2d4-b989-4b3f-bcaf-2814628e68e4.png)
 
-3.3.4.- Corriente en el nodo 3
+#### 3.3.4 Corriente en el nodo 3
 
 ![image](https://user-images.githubusercontent.com/105671364/169482877-b095fa5f-e09d-4b1e-9538-4f0a8becc1c8.png)
  
-3.3.5.- Corriente en el nodo 4
+#### 3.3.5 Corriente en el nodo 4
 
 ![image](https://user-images.githubusercontent.com/105671364/169483258-73ae0baf-700c-408b-9e7c-ec3005e11ac4.png)
 
-3.3.6.- Corriente en el nodo 5 
+#### 3.3.6 Corriente en el nodo 5 
 
 ![image](https://user-images.githubusercontent.com/105671364/169483418-63809554-8c9a-4f9d-bacf-deb90ad3ecf3.png)
 
