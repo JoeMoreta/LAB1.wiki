@@ -89,7 +89,7 @@ Es un circuito que contiene tanto resistores en serie como en paralelo, tal como
 ![image](https://user-images.githubusercontent.com/105671364/169488472-444a4461-669f-444c-a92c-1ca84a0f4e60.png)
 
 ## 5. VIDEO 
-<p>Aquí den estar el link de YouTube de los videos en los que se explique el funcionamiento y la implementación del proyecto. En el video se debe explicar 4 ejercicios o problemas. </p>
+https://youtu.be/y3jknwY2MJ8
 
 ## 6. CONCLUSIONES 
 * Con el laboratorio completado pudimos comprender de mejor forma las leyes de kirchhoff junto con el reforzamiento de los circuitos tanto en serie como en paralelo, puesto que el circuito planteado es uno de resistores mixto.
