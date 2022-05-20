@@ -1,7 +1,7 @@
 # Informe Laboratorio
 ## 1. OBJETIVOS 
 ### Objetivo General:
-
+- 
 ### Objetivos Específicos:
 <p>Los objetivos deben responder claramente la pregunta ¿Qué investigar? El objetivo de la investigación es el enunciado claro y preciso de las metas que se persiguen. En los objetivos de la investigación se detallan las acciones en las que debe emprender el investigador para contestar a las preguntas planteadas en la formulación y sistematización del problema y tiene como propósito el direccionar la investigación.
 
@@ -34,6 +34,10 @@ El contenido debe ser desarrollado </p>
 ## 3. EXPLICACIÓN DEL PROCEDIMIENTO 
 <p>En este punto se debe explicar cómo funcionan la implementación del circuito y los cálculos de respaldo.
 
+![image](https://user-images.githubusercontent.com/105681693/169439009-aa73aa37-e1d5-4954-8a84-656d17bc227f.png)
+
+**Circuito Mixto**
+
 Los diagramas hacen referencia a una representación visual de lo que se ha desarrollado enfocado al software y al hardware. Los diagramas son:
 Diagramas de bloques.
 Diagramas UML. (casos de uso-clase)
@@ -51,4 +55,5 @@ Adicionalmente para el caso de diagramas eléctricos se debe hacer la explicaci�
 <p>Se estable las conclusiones de cada asunto investigado, implicaciones para la teoría y resultados de las experiencias. Estos siempre estarán en relaciona los objetivos generales y específicos. </p>
 
 ## 7. BIBLIOGRAFÍA 
-<p>Emplear normas APA para el informe e IEEE para el artículo </p>
+- https://www.canva.com/design/DAFBMpvx6yM/ix4fSmBbzL8C5GLhK5h14g/edit?layoutQuery=mapa+menatal#
+- https://unicrom.com/ley-de-voltajes-de-kirchhoff/
