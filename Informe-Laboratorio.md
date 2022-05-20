@@ -8,7 +8,9 @@
 * Analizar las distintas fórmulas para poder realizar cálculos precisos junto a los circuitos desarrollados en los programas prácticos.
 
 ## 2. MARCO TEÓRICO 
+### 2.1 Ley de voltaje de Kirchhoff
 ![image](https://user-images.githubusercontent.com/105681693/169441767-df272810-69c4-4343-be7b-aed5f69c7e60.png)
+### 2.2 Ley de corriente de Kirchhoff
 ![image](https://user-images.githubusercontent.com/105696051/169445033-63998d8c-6237-48a7-9b72-aa9bd977f8ec.png)
 
 ## 3. EXPLICACIÓN DEL PROCEDIMIENTO 
