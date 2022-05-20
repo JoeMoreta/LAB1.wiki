@@ -29,15 +29,6 @@
 ![image](https://user-images.githubusercontent.com/105681693/169444300-2528a6fc-c3fe-4a4e-abbb-1307148acf5b.png)
 **<p>Nota: Voltaje y aperaje conectamos de la misma forma, solo cambia el botón del multímetro.**
 
-
-
-Los diagramas hacen referencia a una representación visual de lo que se ha desarrollado enfocado al software y al hardware. Los diagramas son:
-Diagramas de bloques.
-Diagramas UML. (casos de uso-clase)
-Diagramas eléctricos.
-Diagramas esquemáticos.
-Adicionalmente para el caso de diagramas eléctricos se debe hacer la explicación de los circuitos.</p>
-
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
 <p>En este punto se contestará todo lo planteado en las guías. </p>
 
