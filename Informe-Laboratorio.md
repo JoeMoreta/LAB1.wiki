@@ -1,8 +1,9 @@
 # Informe Laboratorio
 ## 1. OBJETIVOS 
 1.1 Objetivo General:
-<p>Investigar sobre el uso de las leyes del Kirchhoff para voltajes y corrientes fundamentales a lo largo de la materia de fundamentos eléctricos mediante aplicaciones en línea, cálculos con fórmula y el uso de aparatos electrónicos. </p>
+<p>- Investigar sobre el uso de las leyes del Kirchhoff para voltajes y corrientes fundamentales a lo largo de la materia de fundamentos eléctricos mediante aplicaciones en línea, cálculos con fórmula y el uso de aparatos electrónicos. </p>
 1.2 Objetivos Específicos:
+- 
 Los objetivos deben responder claramente la pregunta ¿Qué investigar? El objetivo de la investigación es el enunciado claro y preciso de las metas que se persiguen. En los objetivos de la investigación se detallan las acciones en las que debe emprender el investigador para contestar a las preguntas planteadas en la formulación y sistematización del problema y tiene como propósito el direccionar la investigación.
 
 Los objetivos generales dan origen a objetivos específicos que indica lo que se pretende realizar en cada una de las etapas de la investigación. La suma de los objetivos específicos es igual al objetivo general y por tanto a los resultados esperados de la investigación. Conviene notar que son los objetivos específicos los que se investigan y no el objetivo general, ya que este se logra de los resultados.
