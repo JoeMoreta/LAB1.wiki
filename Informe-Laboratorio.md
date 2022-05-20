@@ -36,7 +36,7 @@ Es un circuito que contiene tanto resistores en serie como en paralelo, tal como
 
 ![image](https://user-images.githubusercontent.com/105681693/169446321-653cd2c5-2409-4721-a572-2c25d2024a5b.png)
 
-### 3.2 Tabla trayectorias:
+### 3.2 Verifique si se cumple la Ley de Kirchhoff de Voltajes en cada trayectoria cerrada, considerando las elevaciones de voltaje con signo positivo y las caídas de voltaje con signo negativo.
 ![image](https://user-images.githubusercontent.com/105696051/169567010-cea8959d-ce5a-4b58-b930-5b3ec2e54a3f.png)
 
 ### 3.3 Verifique si se cumple la Ley de Kirchhoff de Corrientes en cada nodo, tomando con signo positivo las corrientes que entran al nodo y con signo negativo las que salen del nodo. Anote los resultados en la tabla 1.3.
@@ -68,18 +68,18 @@ Es un circuito que contiene tanto resistores en serie como en paralelo, tal como
 ![image](https://user-images.githubusercontent.com/105671364/169483418-63809554-8c9a-4f9d-bacf-deb90ad3ecf3.png)
 
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
-<p>En este punto se contestará todo lo planteado en las guías. </p>
-Calculo de error
+
+* Calculo de error
 
 ![image](https://user-images.githubusercontent.com/105671364/169489930-b2bdc4eb-67ca-4607-8e31-9a7ac335d26a.png)
-# TABLA.1.4
+
+* TABLA 1.4
 
 ![image](https://user-images.githubusercontent.com/105671364/169489471-da3377ba-629c-4e77-ab9c-0e282b856f82.png)
 
-# TABAL1.3
+* TABLA 1.3
 
 ![image](https://user-images.githubusercontent.com/105671364/169488472-444a4461-669f-444c-a92c-1ca84a0f4e60.png)
-
 
 ## 5. VIDEO 
 <p>Aquí den estar el link de YouTube de los videos en los que se explique el funcionamiento y la implementación del proyecto. En el video se debe explicar 4 ejercicios o problemas. </p>
