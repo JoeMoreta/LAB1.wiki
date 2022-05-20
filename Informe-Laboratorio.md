@@ -92,8 +92,9 @@ Es un circuito que contiene tanto resistores en serie como en paralelo, tal como
 <p>Aquí den estar el link de YouTube de los videos en los que se explique el funcionamiento y la implementación del proyecto. En el video se debe explicar 4 ejercicios o problemas. </p>
 
 ## 6. CONCLUSIONES 
-- Con el laboratorio completado pudimos comprender de mejor forma las leyes de kirchhoff junto con el reforzamiento de los circuitos tanto en serie como en paralelo, puesto que el circuito planteado es uno de resistores mixto.
-- En la parte de cálculo tanto de voltajes, corrientes, como trayectorias y nodos pudimos poner en práctica nuestro conocimiento sobre la ley de ohm y también el cálculo de resistencias equivalentes con la aplicaciones de kirchhoff.
+* Con el laboratorio completado pudimos comprender de mejor forma las leyes de kirchhoff junto con el reforzamiento de los circuitos tanto en serie como en paralelo, puesto que el circuito planteado es uno de resistores mixto.
+* En la parte de cálculo tanto de voltajes, corrientes, como trayectorias y nodos pudimos poner en práctica nuestro conocimiento sobre la ley de ohm y también el cálculo de resistencias equivalentes con la aplicaciones de kirchhoff.
+* Los conceptos recibidos, ayudarán a ser precisos a la hora de realizar mediciones o cálculos dentro de cualquier circuito.
 
 ## 7. BIBLIOGRAFÍA https
 - Electrónica, M. [MundoElectrónica]. (2020, May 21). Cómo Solucionar Circuitos Mixtos | Teoría básica. Youtube. https://www.youtube.com/watch?v=245-usgm-pk
