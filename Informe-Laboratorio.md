@@ -12,27 +12,27 @@
 ![image](https://user-images.githubusercontent.com/105696051/169445033-63998d8c-6237-48a7-9b72-aa9bd977f8ec.png)
 
 ## 3. EXPLICACIÓN DEL PROCEDIMIENTO 
-### <p>3.1. Reconocemos que el circuito planteado es un "Circuito resistivo Mixto"
+### 3.1. Reconocemos que el circuito planteado es un "Circuito resistivo Mixto"
 <p>¿Qué es un circuito resistivo mixto?
-<p>Es un circuito que contiene tanto resistores en serie como en paralelo, tal como muestra la imagen del laboratorio.
+Es un circuito que contiene tanto resistores en serie como en paralelo, tal como muestra la imagen del laboratorio. </p>
 
 
 ![image](https://user-images.githubusercontent.com/105681693/169443530-9d8c495c-cf9d-4ab0-9796-c0bf67e0cc54.png)
 
-<p>3.1.1. Realizamos el circuito en el simulador _Tinkercard_
+#### 3.1.1 Realizamos el circuito en el simulador _Tinkercard_
 
 ![image](https://user-images.githubusercontent.com/105681693/169439009-aa73aa37-e1d5-4954-8a84-656d17bc227f.png)
 
-<p>3.1.2.Procedemos a medir el voltaje y amperaje con el multímetro conectando de la siguiente manera:
+#### 3.1.2 Procedemos a medir el voltaje y amperaje con el multímetro conectando de la siguiente manera:
 
 ![image](https://user-images.githubusercontent.com/105681693/169444208-4c9995f1-70bd-465b-86bf-04e36364dde9.png)
 ![image](https://user-images.githubusercontent.com/105681693/169444300-2528a6fc-c3fe-4a4e-abbb-1307148acf5b.png)
 
-<p>3.1.3.Llenamos el valor medido en la tabla de voltajes y corrientes.
+#### 3.1.3 Llenamos el valor medido en la tabla de voltajes y corrientes.
 
 ![image](https://user-images.githubusercontent.com/105681693/169446160-6715abcf-8043-44a8-bf57-1e9ff6941986.png)
 
-<p>3.1.4.Manejamos las distintas fórmulas y procedimientos manejados en una circuito mixto para calcular los valores y llenar el renglón faltante.
+#### 3.1.4 Manejamos las distintas fórmulas y procedimientos manejados en una circuito mixto para calcular los valores y llenar el renglón faltante.
 
 ![image](https://user-images.githubusercontent.com/105681693/169446321-653cd2c5-2409-4721-a572-2c25d2024a5b.png)
 
