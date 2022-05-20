@@ -36,10 +36,10 @@ Es un circuito que contiene tanto resistores en serie como en paralelo, tal como
 
 ![image](https://user-images.githubusercontent.com/105681693/169446321-653cd2c5-2409-4721-a572-2c25d2024a5b.png)
 
-### 3.2.Tabla trayectorias:
+### 3.2 Tabla trayectorias:
 ![image](https://user-images.githubusercontent.com/105696051/169567010-cea8959d-ce5a-4b58-b930-5b3ec2e54a3f.png)
 
-### <p>3.3.Verifique si se cumple la Ley de Kirchhoff de Corrientes en cada nodo, tomando con signo positivo las corrientes que entran al nodo y con signo negativo las que salen del nodo. Anote los resultados en la tabla 1.3.
+### 3.3 Verifique si se cumple la Ley de Kirchhoff de Corrientes en cada nodo, tomando con signo positivo las corrientes que entran al nodo y con signo negativo las que salen del nodo. Anote los resultados en la tabla 1.3.
 
 ![image](https://user-images.githubusercontent.com/105671364/169481814-23fc900c-e17a-4b03-9a2b-07f9d2baf7c7.png)
 
