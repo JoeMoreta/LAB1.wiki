@@ -1,10 +1,10 @@
 # Informe Laboratorio
 ## 1. OBJETIVOS 
 ### 1.1 Objetivo General:
-* Investigar sobre el uso de las leyes del Kirchhoff para voltajes y corrientes fundamentales a lo largo de la materia de fundamentos eléctricos mediante aplicaciones en línea, cálculos con fórmula y el uso de aparatos electrónicos. 
+* Investigar sobre el uso de las leyes del Kirchhoff para voltajes y corrientes fundamentales a lo largo de la materia de fundamentos eléctricos, mediante aplicaciones en línea, cálculos con fórmula y el uso de aparatos electrónicos. 
 ### 1.2 Objetivos Específicos:
-* Tener profundizadas las ley de ohm, los circuitos en serie y paralelo para poder realizar el laboratorio.
-* Contar con el simulador _Tinkercard_ para la realización de este circuito reemplazando el circuito en la vida real.
+* Analizar a profundidad las leyes de ohm, los circuitos en serie y paralelo para poder realizar el respectivo laboratorio.
+* Dar uso a páginas o programas prácticos, para así comprender los conceptos de una manera mas intuitiva y sencilla.
 * Tener las distintas fórmulas para calcular a la mano, junto con el circuito del simulador y las distintas tablas a completar.
 
 ## 2. MARCO TEÓRICO 
