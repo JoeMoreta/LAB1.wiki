@@ -18,7 +18,7 @@ Deben presentar directa relación con el tema de investigación y entre sí mism
 Al finalizar la investigación, los objetivos han de ser identificables con los resultados; es decir, toda la investigación deberá estar respondiendo a los objetivos propuestos.
 Considerar la Taxonomía de Bloom </p>
 
-2. MARCO TEÓRICO 
+## 2. MARCO TEÓRICO 
 <p>Este punto requiere que el estudiante realice una amplia consulta bibliográfica sobre el tema de su trabajo.
 Se describe la teoría o conjunto teórico apropiado con la cual el investigador enfrenta su proyecto y la realidad dentro del cual se ubica el problema de investigación, incluye:
 
@@ -31,7 +31,7 @@ Señalar la forma en que la investigación actual enriquece, amplía y profundiz
 Para su desarrollo debe evitarse en lo posible redactar párrafos continuos de texto, para lo cual se debe utilizar mentefactos, cuadro comparativos, esquemas o mapas conceptuales
 El contenido debe ser desarrollado </p>
 
-3. EXPLICACIÓN DEL PROCEDIMIENTO 
+## 3. EXPLICACIÓN DEL PROCEDIMIENTO 
 <p>En este punto se debe explicar cómo funcionan la implementación del circuito y los cálculos de respaldo.
 
 Los diagramas hacen referencia a una representación visual de lo que se ha desarrollado enfocado al software y al hardware. Los diagramas son:
@@ -41,14 +41,14 @@ Diagramas eléctricos.
 Diagramas esquemáticos.
 Adicionalmente para el caso de diagramas eléctricos se debe hacer la explicación de los circuitos.</p>
 
-4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
+## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
 <p>En este punto se contestará todo lo planteado en las guías. </p>
 
-5. VIDEO 
+## 5. VIDEO 
 <p>Aquí den estar el link de YouTube de los videos en los que se explique el funcionamiento y la implementación del proyecto. En el video se debe explicar 4 ejercicios o problemas. </p>
 
-6. CONCLUSIONES 
+## 6. CONCLUSIONES 
 <p>Se estable las conclusiones de cada asunto investigado, implicaciones para la teoría y resultados de las experiencias. Estos siempre estarán en relaciona los objetivos generales y específicos. </p>
 
-7. BIBLIOGRAFÍA 
+## 7. BIBLIOGRAFÍA 
 <p>Emplear normas APA para el informe e IEEE para el artículo </p>
