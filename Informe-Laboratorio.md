@@ -22,6 +22,11 @@
 
 ![image](https://user-images.githubusercontent.com/105681693/169439009-aa73aa37-e1d5-4954-8a84-656d17bc227f.png)
 
+<p>3.Procedemos a medir el voltaje y amperaje con el multímetro conectando de la siguiente manera:
+
+![image](https://user-images.githubusercontent.com/105681693/169444208-4c9995f1-70bd-465b-86bf-04e36364dde9.png)
+
+
 
 Los diagramas hacen referencia a una representación visual de lo que se ha desarrollado enfocado al software y al hardware. Los diagramas son:
 Diagramas de bloques.
@@ -43,3 +48,4 @@ Adicionalmente para el caso de diagramas eléctricos se debe hacer la explicaci�
 - https://www.canva.com/design/DAFBMpvx6yM/ix4fSmBbzL8C5GLhK5h14g/edit?layoutQuery=mapa+menatal#
 - https://unicrom.com/ley-de-voltajes-de-kirchhoff/
 - https://www.mecatronicalatam.com/es/tutoriales/teoria/leyes-de-kirchhoff/
+- https://www.tinkercad.com/things/hVNWb0MxNKn-amazing-uusam/editel?sharecode=SliyEv7LjGwuAhT6ex4GUIvz7X5xDjfNe-llKfeIaxo
