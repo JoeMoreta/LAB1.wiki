@@ -6,17 +6,18 @@
 * Analizar a profundidad las leyes de ohm, los circuitos en serie y paralelo para poder realizar el respectivo laboratorio.
 * Dar uso a páginas o programas prácticos, para así comprender los conceptos de una manera más intuitiva y sencilla.
 * Tener las distintas fórmulas para calcular a la mano, junto con el circuito del simulador y las distintas tablas a completar.
+* Analizar las distintas fórmulas para poder realizar cálculos precisos junto a los circuitos desarrollados en los programas prácticos.
 
 ## 2. MARCO TEÓRICO 
 ![image](https://user-images.githubusercontent.com/105681693/169441767-df272810-69c4-4343-be7b-aed5f69c7e60.png)
 ![image](https://user-images.githubusercontent.com/105696051/169445033-63998d8c-6237-48a7-9b72-aa9bd977f8ec.png)
 
 ## 3. EXPLICACIÓN DEL PROCEDIMIENTO 
-### 3.1. Reconocemos que el circuito planteado es un "Circuito resistivo Mixto"
+### 3.1 Reconocemos que el circuito planteado es un "Circuito resistivo Mixto"
 
 ![image](https://user-images.githubusercontent.com/105681693/169443530-9d8c495c-cf9d-4ab0-9796-c0bf67e0cc54.png)
 
-### 3.2. Realizamos el circuito en el simulador _Tinkercard_
+### 3.2 Realizamos el circuito en el simulador _Tinkercard_
 
 ![image](https://user-images.githubusercontent.com/105681693/169439009-aa73aa37-e1d5-4954-8a84-656d17bc227f.png)
 
