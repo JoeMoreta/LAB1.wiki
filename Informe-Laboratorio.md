@@ -25,7 +25,7 @@
 ![image](https://user-images.githubusercontent.com/105681693/169444208-4c9995f1-70bd-465b-86bf-04e36364dde9.png)
 ![image](https://user-images.githubusercontent.com/105681693/169444300-2528a6fc-c3fe-4a4e-abbb-1307148acf5b.png)
 
-<p>4.Llenamos el valor medido en la tabla de voltajes.
+<p>4.Llenamos el valor medido en la tabla de voltajes y corrientes.
 
 ![image](https://user-images.githubusercontent.com/105681693/169446160-6715abcf-8043-44a8-bf57-1e9ff6941986.png)
 
