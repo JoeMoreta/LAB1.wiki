@@ -4,20 +4,24 @@
 * Investigar sobre el uso de las leyes del Kirchhoff para voltajes y corrientes fundamentales a lo largo de la materia de fundamentos eléctricos, mediante aplicaciones en línea, cálculos con fórmula y el uso de aparatos electrónicos. 
 ### 1.2 Objetivos Específicos:
 * Analizar a profundidad las leyes de ohm, los circuitos en serie y paralelo para poder realizar el respectivo laboratorio.
-* Dar uso a páginas o programas prácticos, para así comprender los conceptos de una manera mas intuitiva y sencilla.
+* Dar uso a páginas o programas prácticos, para así comprender los conceptos de una manera más intuitiva y sencilla.
 * Tener las distintas fórmulas para calcular a la mano, junto con el circuito del simulador y las distintas tablas a completar.
 
 ## 2. MARCO TEÓRICO 
 
-![image](https://user-images.githubusercontent.com/105681693/169441767-df272810-69c4-4343-be7b-aed5f69c7e60.png)
+    ![image](https://user-images.githubusercontent.com/105681693/169441767-df272810-69c4-4343-be7b-aed5f69c7e60.png)
 
+    **2da imagen**
 
 ## 3. EXPLICACIÓN DEL PROCEDIMIENTO 
-<p>En este punto se debe explicar cómo funcionan la implementación del circuito y los cálculos de respaldo.
+<p>1. Reconocemos que el circuito planteado es un **Circuito resistivo Mixto**
+
+    ![image](https://user-images.githubusercontent.com/105681693/169443530-9d8c495c-cf9d-4ab0-9796-c0bf67e0cc54.png)
+
+<p>2. Realizar el circuito en el simulador _Tinkercard_
 
 ![image](https://user-images.githubusercontent.com/105681693/169439009-aa73aa37-e1d5-4954-8a84-656d17bc227f.png)
 
-**Circuito Mixto**
 
 Los diagramas hacen referencia a una representación visual de lo que se ha desarrollado enfocado al software y al hardware. Los diagramas son:
 Diagramas de bloques.
