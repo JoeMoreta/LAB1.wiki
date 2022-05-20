@@ -12,7 +12,6 @@
 ![image](https://user-images.githubusercontent.com/105696051/169445033-63998d8c-6237-48a7-9b72-aa9bd977f8ec.png)
 
 ## 3. EXPLICACIÓN DEL PROCEDIMIENTO 
-
 ### <p>3.1. Reconocemos que el circuito planteado es un "Circuito resistivo Mixto"
 <p>¿Qué es un circuito resistivo mixto?
 <p>Es un circuito que contiene tanto resistores en serie como en paralelo, tal como muestra la imagen del laboratorio.
