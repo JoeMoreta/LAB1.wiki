@@ -21,20 +21,20 @@ Es un circuito que contiene tanto resistores en serie como en paralelo, tal como
 
 ![image](https://user-images.githubusercontent.com/105681693/169443530-9d8c495c-cf9d-4ab0-9796-c0bf67e0cc54.png)
 
-#### 3.1.1 Realizamos el circuito en el simulador _Tinkercard_
+3.1.1 Realizamos el circuito en el simulador _Tinkercard_
 
 ![image](https://user-images.githubusercontent.com/105681693/169439009-aa73aa37-e1d5-4954-8a84-656d17bc227f.png)
 
-#### 3.1.2 Procedemos a medir el voltaje y amperaje con el multímetro conectando de la siguiente manera:
+3.1.2 Procedemos a medir el voltaje y amperaje con el multímetro conectando de la siguiente manera:
 
 ![image](https://user-images.githubusercontent.com/105681693/169444208-4c9995f1-70bd-465b-86bf-04e36364dde9.png)
 ![image](https://user-images.githubusercontent.com/105681693/169444300-2528a6fc-c3fe-4a4e-abbb-1307148acf5b.png)
 
-#### 3.1.3 Llenamos el valor medido en la tabla de voltajes y corrientes.
+3.1.3 Llenamos el valor medido en la tabla de voltajes y corrientes.
 
 ![image](https://user-images.githubusercontent.com/105681693/169446160-6715abcf-8043-44a8-bf57-1e9ff6941986.png)
 
-#### 3.1.4 Manejamos las distintas fórmulas y procedimientos manejados en una circuito mixto para calcular los valores y llenar el renglón faltante.
+3.1.4 Manejamos las distintas fórmulas y procedimientos manejados en una circuito mixto para calcular los valores y llenar el renglón faltante.
 
 ![image](https://user-images.githubusercontent.com/105681693/169446321-653cd2c5-2409-4721-a572-2c25d2024a5b.png)
 
@@ -92,7 +92,8 @@ Es un circuito que contiene tanto resistores en serie como en paralelo, tal como
 <p>Aquí den estar el link de YouTube de los videos en los que se explique el funcionamiento y la implementación del proyecto. En el video se debe explicar 4 ejercicios o problemas. </p>
 
 ## 6. CONCLUSIONES 
-<p>Se estable las conclusiones de cada asunto investigado, implicaciones para la teoría y resultados de las experiencias. Estos siempre estarán en relaciona los objetivos generales y específicos. </p>
+- Con el laboratorio completado pudimos comprender de mejor forma las leyes de kirchhoff junto con el reforzamiento de los circuitos tanto en serie como en paralelo, puesto que el circuito planteado es uno de resistores mixto.
+- En la parte de cálculo tanto de voltajes, corrientes, como trayectorias y nodos pudimos poner en práctica nuestro conocimiento sobre la ley de ohm y también el cálculo de resistencias equivalentes con la aplicaciones de kirchhoff.
 
 ## 7. BIBLIOGRAFÍA https
 - Electrónica, M. [MundoElectrónica]. (2020, May 21). Cómo Solucionar Circuitos Mixtos | Teoría básica. Youtube. https://www.youtube.com/watch?v=245-usgm-pk
