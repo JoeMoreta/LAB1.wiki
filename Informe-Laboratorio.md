@@ -14,11 +14,11 @@
 
 
 ## 3. EXPLICACIÓN DEL PROCEDIMIENTO 
-<p>1. Reconocemos que el circuito planteado es un **Circuito resistivo Mixto**
+<p> 1. Reconocemos que el circuito planteado es un "Circuito resistivo Mixto"
 
 ![image](https://user-images.githubusercontent.com/105681693/169443530-9d8c495c-cf9d-4ab0-9796-c0bf67e0cc54.png)
 
-<p>2. Realizar el circuito en el simulador _Tinkercard_
+<p>2. Realizamos el circuito en el simulador _Tinkercard_
 
 ![image](https://user-images.githubusercontent.com/105681693/169439009-aa73aa37-e1d5-4954-8a84-656d17bc227f.png)
 
