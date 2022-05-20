@@ -9,14 +9,14 @@
 
 ## 2. MARCO TEÓRICO 
 
-    ![image](https://user-images.githubusercontent.com/105681693/169441767-df272810-69c4-4343-be7b-aed5f69c7e60.png)
+![image](https://user-images.githubusercontent.com/105681693/169441767-df272810-69c4-4343-be7b-aed5f69c7e60.png)
 
-    **2da imagen**
+
 
 ## 3. EXPLICACIÓN DEL PROCEDIMIENTO 
 <p>1. Reconocemos que el circuito planteado es un **Circuito resistivo Mixto**
 
-    ![image](https://user-images.githubusercontent.com/105681693/169443530-9d8c495c-cf9d-4ab0-9796-c0bf67e0cc54.png)
+![image](https://user-images.githubusercontent.com/105681693/169443530-9d8c495c-cf9d-4ab0-9796-c0bf67e0cc54.png)
 
 <p>2. Realizar el circuito en el simulador _Tinkercard_
 
