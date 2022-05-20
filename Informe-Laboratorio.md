@@ -42,3 +42,4 @@ Adicionalmente para el caso de diagramas eléctricos se debe hacer la explicaci�
 ## 7. BIBLIOGRAFÍA 
 - https://www.canva.com/design/DAFBMpvx6yM/ix4fSmBbzL8C5GLhK5h14g/edit?layoutQuery=mapa+menatal#
 - https://unicrom.com/ley-de-voltajes-de-kirchhoff/
+- https://www.mecatronicalatam.com/es/tutoriales/teoria/leyes-de-kirchhoff/
