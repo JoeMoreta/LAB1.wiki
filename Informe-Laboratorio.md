@@ -2,7 +2,7 @@
 ## 1. OBJETIVOS 
 ### 1.1 Objetivo General:
 * Investigar sobre el uso de las leyes del Kirchhoff para voltajes y corrientes fundamentales a lo largo de la materia de fundamentos eléctricos, mediante aplicaciones en línea, cálculos con fórmula y el uso de aparatos electrónicos. 
-* Calcular los valores de voltajes, corrientes y resistencias, enfocándose en lo aprendido en el estudio dela materia con la ayuda de los distitos objetos de medición.
+* Calcular valores de voltajes, corrientes y resistencias, enfocándose en lo aprendido durante el estudio de la materia con la ayuda de los distintas herramientas de medición.
  
 ### 1.2 Objetivos Específicos:
 * Analizar a profundidad las leyes de ohm, los circuitos en serie y paralelo para poder realizar el respectivo laboratorio.
