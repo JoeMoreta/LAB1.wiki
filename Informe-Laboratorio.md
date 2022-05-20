@@ -81,8 +81,8 @@ Calculo de error
 ## 6. CONCLUSIONES 
 <p>Se estable las conclusiones de cada asunto investigado, implicaciones para la teoría y resultados de las experiencias. Estos siempre estarán en relaciona los objetivos generales y específicos. </p>
 
-## 7. BIBLIOGRAFÍA 
-- https://www.canva.com/design/DAFBMpvx6yM/ix4fSmBbzL8C5GLhK5h14g/edit?layoutQuery=mapa+menatal#
-- https://unicrom.com/ley-de-voltajes-de-kirchhoff/
-- https://www.mecatronicalatam.com/es/tutoriales/teoria/leyes-de-kirchhoff/
-- https://www.tinkercad.com/things/hVNWb0MxNKn-amazing-uusam/editel?sharecode=SliyEv7LjGwuAhT6ex4GUIvz7X5xDjfNe-llKfeIaxo
+## 7. BIBLIOGRAFÍA https
+-  Canva.Com. Retrieved May 20, 2022, from https://www.canva.com/design/DAFBMpvx6yM/ix4fSmBbzL8C5GLhK5h14g/edit?layoutQuery=mapa+menatal#
+- Anonimo. (2020, Diciembre 2). Ley de voltajes de Kirchhoff - electrónica unicrom. Electrónica Unicrom. https://unicrom.com/ley-de-voltajes-de-kirchhoff/
+- Rescatado. Mayo 20, 2022, por http://-https://www.mecatronicalatam.com/es/tutoriales/teoria/leyes-de-kirchhoff/
+Tinkercad. Rescatado May 20, 2022, por https://www.tinkercad.com/things/hVNWb0MxNKn-amazing-uusam/editel?sharecode=SliyEv7LjGwuAhT6ex4GUIvz7X5xDjfNe-llKfeIaxo
